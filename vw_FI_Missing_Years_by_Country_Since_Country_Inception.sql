@@ -7,8 +7,8 @@ with All_Countries_All_Years_CTE as (
 	,[Year]
 
 	from
-	SCOTTJCZ.dbo.vw_Years_of_Publication
-	cross join SCOTTJCZ.dbo.vw_All_Countries
+	SCOTTJCZ.dbo.vw_FI_Years_of_Publication
+	cross join SCOTTJCZ.dbo.vw_FI_All_Countries
 )
 
 
