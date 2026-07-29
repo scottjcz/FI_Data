@@ -1,4 +1,4 @@
-CREATE VIEW dbo.vw_First_Year_Index_Measurement_by_Country
+CREATE VIEW dbo.vw_FI_First_Year_Index_Measurement_by_Country
 AS
 
 with First_Year_of_Index_Measurement_CTE as (
