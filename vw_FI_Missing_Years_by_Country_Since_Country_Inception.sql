@@ -1,4 +1,4 @@
-create view vw_Missing_Years_by_Country_Since_Country_Inception
+create view vw_FI_Missing_Years_by_Country_Since_Country_Inception
 as
 
 with All_Countries_All_Years_CTE as (
